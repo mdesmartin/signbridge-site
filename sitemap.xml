@@ -28,4 +28,18 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://signbridge-app.com/en/privacy.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://signbridge-app.com/en/privacy.html"/>
  </url>
+ <url>
+  <loc>https://signbridge-app.com/presse.html</loc>
+  <lastmod>2026-12-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://signbridge-app.com/presse.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://signbridge-app.com/en/press.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://signbridge-app.com/en/press.html"/>
+ </url>
+ <url>
+  <loc>https://signbridge-app.com/en/press.html</loc>
+  <lastmod>2026-12-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://signbridge-app.com/presse.html"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://signbridge-app.com/en/press.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://signbridge-app.com/en/press.html"/>
+ </url>
 </urlset>
